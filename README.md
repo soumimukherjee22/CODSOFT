@@ -1,0 +1,27 @@
+📊 CodSoft Data Science Internship Projects
+This repository showcases the projects and tasks completed during my Data Science Internship at CodSoft. The internship focused on gaining hands-on experience in the field of data analytics, machine learning, and statistical modeling.
+
+🛠️ Internship Details
+Company: CodSoft (ISO 9001:2015 Certified & MSME Registered)
+
+Role: Data Science Intern
+
+Duration: April 5, 2026 – May 5, 2026
+
+ID: BY25RY280885
+
+🚀 Key Projects
+(List your specific tasks here, for example:)
+
+Task 2
+
+Task 4
+
+Task 5
+
+🧪 Technologies Used
+Language: Python
+
+Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
+Tools: Jupyter Notebook / Google Colab
