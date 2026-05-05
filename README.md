@@ -13,11 +13,11 @@ ID: BY25RY280885
 🚀 Key Projects
 (List your specific tasks here, for example:)
 
-Task 2
+Task 2: https://github.com/soumimukherjee22/movie_rating_prediction_python_codsoft
 
-Task 4
+Task 4: https://github.com/soumimukherjee22/sales_prediction_python
 
-Task 5
+Task 5: https://github.com/soumimukherjee22/credit_card_fraud_detection_python
 
 🧪 Technologies Used
 Language: Python
